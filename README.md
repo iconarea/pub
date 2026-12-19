@@ -13,4 +13,4 @@ Pub
 - [서일대 AI 영화·웹툰·다국어 제작센터 제안서](proposals/university-ai-creative-studio/seoil-proposal.md)
 - [공통 기술설계·비용산정·검수·IP 부속서](proposals/university-ai-creative-studio/technical-and-contract-annex.md)
 
-기술용역 평가액 8,800만원 이하(잠정), 합의된 범위 무상 제공 검토. 장비·자재·운영 및 실제 경비 별도. 두 제안은 대안이며 입학·장학과 무관한 독립 기술협력입니다.
+기술용역 평가액 8,800만원 이하(잠정), 기본 유상 구축비 5,000만원, 차액 3,800만원 상당은 협력 할인/기술지원으로 검토. 장비·자재·운영 및 실제 경비 별도, 추가 범위 별도 협의. 두 제안은 대안이며 입학·장학과 무관한 독립 기술협력입니다.
