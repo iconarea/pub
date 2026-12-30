@@ -1,0 +1,162 @@
+<!doctype html>
+<!-- Keep the proposal self-contained for offline reviews and mobile sharing. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061b22">
+<title>VST | 암 치료기기 연구용 광학 · 영상 시스템 공동개발</title>
+<meta name="description" content="의료기기 제조사와 연구팀을 위한 VST의 광학 공동개발 제안. 형광 영상과 레이저 조사 분포를 모형 시료로 비교하고, 시제품의 평가 기준을 함께 정합니다.">
+<style>
+/* Keep the two optical examples legible without external fonts or images. */
+[hidden]{display:none!important}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;color:#102d33;background:#f5f8f6;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",UnDotum,sans-serif;word-break:keep-all;line-height:1.65;letter-spacing:-.025em}
+:root{--mint:#80f5c6;--sea:#046956;--ink:#061b22;--line:#cfdedb}
+.wrap{width:min(1160px,89%);margin:auto}a{color:inherit;text-decoration:none}p,h1,h2,h3,figure{margin:0}a:focus-visible,button:focus-visible{outline:3px solid #e6a72a;outline-offset:5px}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer;border:0}header,footer,.hero{color:white;background:var(--ink)}
+nav,.brand,.actions,.bar,footer .wrap{display:flex;align-items:center;gap:22px}nav,footer .wrap,.bar{justify-content:space-between}nav{height:82px;border-bottom:1px solid #ffffff28}
+.brand{gap:15px}.brand strong{font:bold italic 31px Arial;letter-spacing:-2px}.brand small,.label,.tag,figcaption{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.14em}.brand small{color:#b3cbcc;border-left:1px solid #526d70;padding-left:15px}.links{display:flex;gap:30px;align-items:center;font-size:14px}.links a:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}.links a:last-child{color:var(--mint)}
+.hero{background:radial-gradient(ellipse at 73% 50%,#0b3941 0%,#061b22 58%)}.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;padding:45px 0 58px}
+.label{color:var(--sea);margin-bottom:15px;display:flex;align-items:center;gap:11px}.label:before{content:"";display:inline-block;width:27px;height:2px;background:currentColor}.hero .label,.contact .label{color:var(--mint)}
+h1{font-size:clamp(37px,4.3vw,62px);line-height:1.17;letter-spacing:-.065em;margin:22px 0}h1 em{font-style:normal;color:var(--mint)}.intro{font-size:clamp(16px,1.45vw,19px);max-width:26em;color:#c2d4d6}.actions{margin-top:30px;flex-wrap:wrap;gap:12px}
+.btn{font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:19px;border-radius:8px;padding:13px 21px;background:var(--mint);color:var(--ink);border:1px solid transparent}.btn:hover{background:#b6ffdf}.outline{color:#f6fffb;background:transparent;border-color:#638285}.outline:hover{background:#ffffff12}
+.hero svg,article svg{display:block;width:100%;height:auto}figcaption{text-align:center;color:#9fbabe;font-weight:400;letter-spacing:.045em}.section{padding:78px 0}h2{font-size:clamp(28px,3.1vw,42px);letter-spacing:-.055em;line-height:1.32}.sub{margin-top:14px;color:#456269;font-size:17px}.cases{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:35px}article{border-radius:18px;overflow:hidden;background:white;border:1px solid var(--line)}
+article figure{background:#0b252d;padding:18px 18px 14px}article figcaption{margin-top:10px;font-size:12px}.copy{padding:30px}.tag{color:var(--sea)}h3{font-size:24px;line-height:1.4;letter-spacing:-.045em;margin:7px 0 12px}article p,li p,dd{color:#405e65}dl{margin:23px 0 0}dl div{display:grid;grid-template-columns:6.1em 1fr;border-top:1px solid #e1e9e7;padding:13px 0;font-size:15px}dt{color:var(--sea);font-weight:bold}dd{margin:0}
+.extra{margin-top:55px}.list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:20px}.list div{display:grid;grid-template-columns:32px 1fr;align-items:baseline;border-top:1px solid var(--line);padding:18px 0}.list b,.steps b{font:600 13px monospace;color:var(--sea)}.list strong{font-size:18px}.list p{grid-column:2;color:#4c656a;font-size:15px;margin-top:4px}
+.process{background:#e3efeb}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;padding:0;list-style:none;margin:36px 0 0}.steps li{border-top:1px solid #95b7ad;padding-top:20px}.steps h3{font-size:22px}
+.contact{background:#092832;color:white}.contact .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:42px}.contact p{color:#bed5d5;margin-top:16px;max-width:31em}.brief{padding:26px;background:#103843;border:1px solid #37616c;border-radius:15px}.brief p{margin:0;white-space:pre-line;color:#ebfffa;font-size:15px}.brief .actions{margin-top:20px}.brief small{font-size:13px;color:var(--mint)}.brief small:empty{display:none}.notice{font-size:14px;padding:25px 0;color:#415c61}.notice strong{color:#163d40}footer .wrap{font-size:13px;color:#c0d4d5;min-height:76px}.bar button{background:transparent;color:var(--sea);padding:10px 0;font-size:14px;font-weight:bold}
+@media(max-width:930px){.hero .wrap{grid-template-columns:1fr 1fr}.intro{font-size:16px}.btn{font-size:14px;padding:11px 14px}.copy{padding:23px}.contact .wrap{grid-template-columns:1fr 1.2fr}.brand small{display:none}}
+@media(max-width:760px){nav{height:65px}.links{gap:16px;font-size:13px}.links a:nth-child(2){display:none}.hero .wrap,.cases,.contact .wrap,.list,.steps{grid-template-columns:1fr}.hero .wrap{padding:42px 0 27px;gap:14px}.hero figure{max-width:440px;width:100%;margin:auto}.intro{max-width:30em}h1{font-size:clamp(34px,8.5vw,49px);margin:15px 0}.section{padding:45px 0}.actions{margin-top:22px;gap:9px}.label{font-size:10px}.sub{font-size:16px}.cases{margin-top:25px}.bar{align-items:start;flex-direction:column;gap:5px}.bar button{padding:4px 0}.steps,.contact .wrap{gap:24px}.brief{padding:20px}.extra{margin-top:36px}h3{font-size:22px}article figure{padding:12px}.copy{padding:20px}footer .wrap{flex-wrap:wrap;gap:8px;padding:20px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{@page{size:A4;margin:13mm}*{print-color-adjust:exact}body{font-size:10pt}.wrap{width:94%}nav{height:48px}.links,.actions,.bar button,footer{display:none}.hero .wrap{grid-template-columns:1.1fr 1fr;padding:14px 0 24px}h1{font-size:27px}.intro,.sub,dl div,.brief p,.list p,.notice{font-size:10pt}.section{padding:23px 0}.cases,.list,.contact .wrap{grid-template-columns:1fr 1fr;gap:12px}.cases{margin-top:15px}.copy,.brief{padding:14px}article figure{padding:10px}h2{font-size:21px}h3,.steps h3,.list strong{font-size:16px}dl{margin-top:11px}dl div{padding:7px 0}.extra{break-before:page;margin-top:0}.list div{padding:12px 0}.steps{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}.brief .actions{display:block;margin-top:10px}.brief button,#status{display:none}.contact a[href^="https"]{display:block;padding:3px;color:white;background:none;font-size:10pt}.contact a[href^="https"]:after{content:"  vst.kr/#contact"}}
+</style></head>
+<body id="top">
+<header><nav class="wrap" aria-label="주 메뉴">
+<a class="brand" href="https://vst.kr/"><strong>VST</strong><small>PRECISION OPTICS</small></a>
+<div class="links"><a href="#projects">개발 분야</a><a href="#process">협업 절차</a><a href="#inquiry">기술 상담 ↗</a></div>
+</nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><div class="label">ONCOLOGY &nbsp; / &nbsp; RESEARCH OPTICS</div>
+<h1>암 치료기기 연구용<br><em>광학·영상 시스템</em></h1>
+<p class="intro">약한 형광도 배경과 구별될까요? 레이저 빛이 표면에 고르게 닿을까요? VST가 의료기기 개발팀과 함께 모형 시료로 확인할 방법을 설계합니다.</p>
+<div class="actions"><a class="btn" href="#inquiry">공동개발 문의 <span aria-hidden="true">↗</span></a><a class="btn outline" href="#projects">제안 8종 보기 ↓</a></div></div>
+<!-- Illustrate a fictional test bench without showing any proprietary lens design. -->
+<figure>
+<svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="형광 모형 시료 위에 카메라가 놓인 광학 시험대 개념도">
+<defs>
+<linearGradient id="metal"><stop stop-color="#102933"/><stop offset=".12" stop-color="#416271"/><stop offset=".25" stop-color="#73969b"/><stop offset=".34" stop-color="#314e5a"/><stop offset=".62" stop-color="#0c212c"/><stop offset=".87" stop-color="#06131e"/><stop offset="1" stop-color="#2e5260"/></linearGradient>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#58ffd1" stop-opacity=".04"/><stop offset="1" stop-color="#61ffd4" stop-opacity=".37"/></linearGradient>
+<radialGradient id="lens"><stop stop-color="#0a2538"/><stop offset=".38" stop-color="#1b5966"/><stop offset=".69" stop-color="#39aba2"/><stop offset=".87" stop-color="#73ffcb"/><stop offset="1" stop-color="#14595f"/></radialGradient>
+<radialGradient id="dot"><stop stop-color="#edffbe"/><stop offset=".32" stop-color="#8fff99"/><stop offset=".45" stop-color="#33f7ac"/><stop offset="1" stop-color="#1eeeb7" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#b0f9ef" stroke-opacity=".14" fill="none"/></pattern>
+<pattern id="ribs" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0V5" stroke="#040f1e" stroke-width="2"/></pattern>
+<g id="spots"><circle r="21" fill="url(#dot)"/><circle cx="47" r="21" opacity=".68" fill="url(#dot)"/><circle cx="94" r="21" opacity=".39" fill="url(#dot)"/><circle cx="141" r="21" opacity=".2" fill="url(#dot)"/></g>
+</defs>
+<g fill="none" stroke="#5fa8aa" stroke-width="1"><circle cx="280" cy="227" r="191" opacity=".2" stroke-dasharray="2 6"/><path d="M280 0V430M6 222H554" opacity=".25" stroke-dasharray="5 5"/></g>
+<g transform="translate(280 329) scale(1 .434) rotate(-30)">
+<rect x="-174" y="-105" width="348" height="245" rx="14" fill="#07171e" stroke="#557c85" stroke-width="2"/>
+<rect x="-174" y="-122" width="348" height="244" rx="14" fill="#163e4b" stroke="#80b5ba" stroke-width="2"/>
+<rect x="-171" y="-121" width="342" height="242" rx="14" fill="url(#grid)"/>
+<rect x="-123" y="-87" width="246" height="174" rx="10" fill="#082328" stroke="#6cdcb9" stroke-width="2"/>
+<g transform="translate(-70 -48)"><use href="#spots"/><use href="#spots" y="48" opacity=".85"/><use href="#spots" y="96" opacity=".6"/></g>
+</g>
+<path d="M233 210L151 332Q280 404 409 332L327 210Z" fill="url(#light)"/>
+<g stroke="#87fae2" fill="none" opacity=".68"><path d="M233 210L151 332M327 210L409 332"/><ellipse cx="280" cy="332" rx="129" ry="34" stroke-dasharray="4 5"/></g>
+<g stroke="#658791"><path d="M190 50L251 21L373 39L373 129L310 159L190 137Z" fill="#0e2533"/><path d="M190 50L251 21L373 39L310 70Z" fill="#587783"/><path d="M190 50L310 70V159L190 137Z" fill="#294c59"/>
+<path d="M222 108V134a58 17 0 0 0 116 0V108Z" fill="#203540" stroke="none"/><path d="M213 126V160a67 20 0 0 0 134 0V126a67 20 0 0 1-134 0" fill="url(#metal)"/><ellipse cx="280" cy="154" rx="67" ry="19" fill="#09212a"/>
+<path id="rim" d="M220 155V202a60 19 0 0 0 120 0V155a60 19 0 0 1-120 0" fill="url(#metal)"/><use href="#rim" fill="url(#ribs)" stroke="none" opacity=".6"/>
+<ellipse cx="280" cy="201" rx="60" ry="19" fill="#06202c"/>
+<path d="M225 202V213a55 17 0 0 0 110 0V202a55 17 0 0 1-110 0" fill="url(#metal)"/>
+<ellipse cx="280" cy="213" rx="55" ry="17" fill="#07161b"/><ellipse cx="280" cy="214" rx="46" ry="13" fill="url(#lens)" stroke="#4effc7"/>
+</g>
+<g stroke="#5e8291" stroke-width="3"><path d="M323 79l36-18m-36 26 36-18m-36 26 36-18m-36 26 36-18m-36 26 36-18"/></g>
+<circle cx="292" cy="82" r="3" fill="#7ffbc9"/><text x="207" y="69" transform="skewY(9)" fill="#d4e4e9" font-family="Arial" font-size="16" font-weight="bold" font-style="italic">VST</text>
+<g fill="none" stroke="#83c2c2"><path d="M350 124L405 91H528M215 274L158 235H38M374 350L431 390H533"/></g>
+<g fill="#b4e8df" font-family="Arial" font-size="13" letter-spacing="1.6"><text x="408" y="82">CAMERA</text><text x="38" y="226">FIELD OF VIEW</text><text x="433" y="381">PHANTOM</text></g>
+</svg><figcaption>FIG. 01 &nbsp; / &nbsp; 형광 모형 시험대 개념도</figcaption></figure>
+</div></section>
+<!-- Separate illustrative patterns and planned deliverables from measured results. -->
+<section class="section wrap" id="projects">
+<div class="label">01 &nbsp; / &nbsp; DEVELOPMENT</div>
+<div class="bar"><h2>시제품에서 먼저 확인할 두 가지</h2><button type="button" id="print" hidden>인쇄 · PDF 저장 ↗</button></div>
+<p class="sub">VST의 산업용 렌즈 설계와 머신비전 경험을 바탕으로 제안하는 연구 협력 과제입니다.</p>
+<div class="cases">
+<article><figure>
+<svg viewBox="0 0 460 166" role="img" aria-label="배경 밝기가 다른 두 화면에 같은 형광 패턴을 그린 비교 예시">
+<defs>
+<radialGradient id="green"><stop stop-color="#d6ffb6"/><stop offset=".4" stop-color="#71f9aa"/><stop offset="1" stop-color="#18e690" stop-opacity="0"/></radialGradient>
+<g id="row" fill="url(#green)"><circle cx="0" r="16"/><circle cx="45" r="16" opacity=".7"/><circle cx="90" r="16" opacity=".4"/><circle cx="135" r="16" opacity=".22"/></g>
+<g id="sample"><use href="#row"/><use href="#row" y="36"/><use href="#row" y="72"/></g></defs>
+<rect x="5" y="6" width="216" height="132" rx="9" fill="#276354"/><rect x="239" y="6" width="216" height="132" rx="9" fill="#021920"/>
+<use href="#sample" x="45" y="36"/><use href="#sample" x="279" y="36"/>
+<g fill="#b5dad6" font-family="Arial" text-anchor="middle" font-size="12" letter-spacing="1.3"><text x="113" y="159">A · HIGH BACKGROUND</text><text x="347" y="159">B · LOW BACKGROUND</text></g>
+</svg><figcaption>형광 패턴의 배경 차이 · 설명용 합성 이미지</figcaption></figure>
+<div class="copy"><span class="tag">01 &nbsp; / &nbsp; FLUORESCENCE</span>
+<h3>수술용 형광 영상 모듈</h3>
+<p>조명이나 필터를 바꾸면 약한 신호가 얼마나 잘 보일까요? 같은 모형을 촬영해 배경 밝기와 형광 신호를 비교하는 시험을 제안합니다.</p>
+<dl><div><dt>협력 대상</dt><dd>수술용 카메라 제조사, 의료영상 연구팀</dd></div>
+<div><dt>비교 항목</dt><dd>배경 대비 신호, 화면 가장자리 밝기, 반복 촬영 시 편차</dd></div>
+<div><dt>예상 산출물</dt><dd>조건별 비교 영상, 광학 모듈 구성안, 평가표</dd></div></dl></div></article>
+<article><figure>
+<svg viewBox="0 0 460 166" role="img" aria-label="중심이 밝은 조사 패턴과 가로 방향의 상대 밝기 곡선을 그린 예시">
+<defs><radialGradient id="heat"><stop stop-color="#fff9c4"/><stop offset=".27" stop-color="#ffc05d"/><stop offset=".52" stop-color="#fa6850"/><stop offset=".74" stop-color="#744e9a"/><stop offset="1" stop-color="#101d34"/></radialGradient>
+<linearGradient id="area" x2="0" y2="1"><stop stop-color="#ffba63" stop-opacity=".44"/><stop offset="1" stop-color="#ff9861" stop-opacity=".02"/></linearGradient></defs>
+<rect x="5" y="6" width="216" height="132" rx="9" fill="#101d34"/><ellipse cx="113" cy="72" rx="97" ry="66" fill="url(#heat)"/>
+<rect x="239" y="6" width="216" height="132" rx="9" fill="#071a25"/>
+<path d="M15 72H211M113 15V129" stroke="#fff" stroke-dasharray="3 4" opacity=".8"/>
+<path d="M255 40H439M255 80H439M255 120H439M300 15V120M347 15V120M394 15V120" stroke="#264452" fill="none"/>
+<path d="M255 120C316 120 310 24 347 24S378 120 439 120" fill="url(#area)" stroke="#ffc176" stroke-width="2.5"/>
+<g fill="#b5dad6" font-family="Arial" text-anchor="middle" font-size="12" letter-spacing="1.3"><text x="113" y="159">BEAM MAP</text><text x="347" y="159">CENTER PROFILE</text></g>
+</svg><figcaption>조사면과 중심선의 상대 밝기 · 설명용 합성 이미지</figcaption></figure>
+<div class="copy"><span class="tag">02 &nbsp; / &nbsp; BEAM PROFILING</span>
+<h3>레이저 조사 분포 검사기</h3>
+<p>레이저가 한쪽에 치우치거나 특정 부위에 집중될까요? 시험면의 밝기 분포를 목표 패턴과 비교해 조립 전후의 변화를 살펴봅니다.</p>
+<dl><div><dt>협력 대상</dt><dd>치료용 레이저 제조사, 광원 품질관리팀</dd></div>
+<div><dt>비교 항목</dt><dd>조사 중심 이동, 유효 영역의 균일도, 반복 측정 시 편차</dd></div>
+<div><dt>예상 산출물</dt><dd>분포 지도, 중심선 밝기 그래프, 검사 절차 초안</dd></div></dl></div></article>
+</div>
+<div class="extra"><h3>함께 검토할 수 있는 여섯 분야</h3>
+<div class="list">
+<div><b>03</b><strong>근적외선 형광 내시경</strong><p>좁은 시야에서 백색광 영상과 형광 영상의 위치 차이 비교</p></div>
+<div><b>04</b><strong>광역학 치료 연구용 광전달 장치</strong><p>모형 표면에서 광전달 부품별 조명 범위 비교</p></div>
+<div><b>05</b><strong>디지털 병리 현미경</strong><p>표준 슬라이드로 초점 변화와 영상 연결부 점검</p></div>
+<div><b>06</b><strong>다중분광 영상 장치</strong><p>표준 반사판을 이용해 파장 대역별 영상 차이 비교</p></div>
+<div><b>07</b><strong>방사선 치료 연구용 위치 추적 카메라</strong><p>이동 모형의 기준 위치와 영상 추적 결과 비교</p></div>
+<div><b>08</b><strong>광간섭단층촬영(OCT) 모듈</strong><p>다층 모형에서 경계의 선명도와 반복 촬영 결과 비교</p></div>
+</div></div></section>
+<section class="section process" id="process"><div class="wrap">
+<div class="label">02 &nbsp; / &nbsp; COLLABORATION</div><h2>첫 상담부터 시제품 평가까지</h2>
+<ol class="steps">
+<li><b>STEP 01</b><h3>검사 과제 정리</h3><p>개발 중인 장비와 확인하려는 현상을 듣고, 비교할 영상과 판단 기준을 정합니다.</p></li>
+<li><b>STEP 02</b><h3>시험 범위 합의</h3><p>모형 시료와 기존 장비의 활용 범위를 정하고, 예상 비용과 일정, 제공할 결과물을 협의합니다.</p></li>
+<li><b>STEP 03</b><h3>비교 결과 검토</h3><p>합의한 조건에서 얻은 영상과 측정 기록을 함께 검토하고, 다음 시제품에 반영할 변경점을 정합니다.</p></li>
+</ol></div></section>
+<section class="section contact" id="inquiry"><div class="wrap"><div>
+<div class="label">03 &nbsp; / &nbsp; CONTACT VST</div><h2>무엇을 확인하고 싶으신가요?</h2>
+<p>장비 종류와 해결하려는 문제만 알려주셔도 됩니다. 첫 문의에는 환자 정보, 임상 영상, 비공개 도면을 제외해 주세요.</p></div>
+<div class="brief"><p id="message">VST 광학 공동개발 상담을 요청합니다.
+관심 분야와 장비 종류
+확인하고 싶은 현상
+사용 가능한 모형 또는 시험 장비
+희망 일정</p>
+<div class="actions"><button class="btn outline" type="button" id="copy" hidden>문의 양식 복사</button><a class="btn" href="https://vst.kr/#contact">VST 문의처 열기 ↗</a></div><small role="status" id="status"></small></div></div></section>
+<aside class="notice wrap"><strong>연구개발 협력 제안</strong> &nbsp; 소개한 8개 분야는 공동개발 후보입니다. 그림은 모두 설명용으로 제작했으며 임상 영상이나 실측 결과가 아닙니다. 의료기기 허가, 판매 또는 진단·치료 효과를 주장하지 않습니다.</aside>
+</main>
+<footer><div class="wrap"><a href="https://vst.kr/">VST &nbsp; · &nbsp; Precision Optics &nbsp; / &nbsp; vst.kr</a><a href="#top">맨 위로 ↑</a></div></footer>
+<!-- Support local viewing with a selection fallback when clipboard access is unavailable. -->
+<script>
+const copyButton=document.querySelector('#copy'),printButton=document.querySelector('#print');
+copyButton.hidden=printButton.hidden=false;
+printButton.onclick=()=>window.print();
+copyButton.onclick=async()=>{
+ const message=document.querySelector('#message'),output=document.querySelector('#status');
+ try{
+  await navigator.clipboard.writeText(message.innerText);
+  output.textContent='문의 양식을 복사했습니다. 문의처에서 내용을 채워 보내세요.';
+ }catch{
+  const selection=window.getSelection();
+  selection.selectAllChildren(message);
+  output.textContent='선택한 문의 양식을 길게 누르거나 복사 단축키를 이용하세요.';
+ }
+};
+</script>
+</body></html>
