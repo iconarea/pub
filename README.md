@@ -4,9 +4,11 @@
 
 ## 송세준 대표
 
-![송세준 대표 명함 앞면](./Song_Sejun_Front.png)
+**Song Sei Joon**
 
-![송세준 대표 명함 뒷면](./Song_Sejun_Back.png)
+![송세준 대표 명함 앞면](./Song_Sei_Joon_Front.png)
+
+![송세준 대표 명함 뒷면](./Song_Sei_Joon_Back.png)
 
 ## 김호형 대표
 
@@ -26,3 +28,4 @@
 ![한상호 대표 명함 앞면](./Han_Sangho_Front.png)
 
 ![한상호 대표 명함 뒷면](./Han_Sangho_Back.png)
+
