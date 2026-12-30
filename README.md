@@ -4,7 +4,7 @@
 
 ## 송세준 대표
 
-**Song Sei Joon**
+**Song Sei Joon** · 함께하는 사회 (Together Movement) · [Power Blog](https://blog.naver.com/sjhannah)
 
 ![송세준 대표 명함 앞면](./Song_Sei_Joon_Front.png)
 
@@ -28,4 +28,5 @@
 ![한상호 대표 명함 앞면](./Han_Sangho_Front.png)
 
 ![한상호 대표 명함 뒷면](./Han_Sangho_Back.png)
+
 
